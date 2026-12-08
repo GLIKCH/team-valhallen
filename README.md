@@ -10,6 +10,8 @@ Main Quest was designed to give apartment residents a direct line to the mainten
 Resident submits an issue → Maintenance ticket → Service crew receives the request
 ```
 
+The design also gives managers a way to assign technicians and set due dates. Technicians can add notes and mark tickets complete. Those steps are shown in the flowchart; they haven’t been verified in a running build.
+
 ## What’s in this repository
 
 | Artifact | What it shows |
